@@ -12,4 +12,4 @@
 	branch = main
 [submodule "beacon-binary-format"]
 	path = beacon-binary-format
-	url = https://github.com/maris-development/beacon-binary-format.git
+	url = https://github.com/AQUAVIEW-DAH/beacon-binary-format
